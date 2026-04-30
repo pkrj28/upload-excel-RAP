@@ -1,0 +1,4 @@
+@EndUserText.label: 'aaa'
+define service Ztest_def {
+  expose ztest_travel as Travel;
+}

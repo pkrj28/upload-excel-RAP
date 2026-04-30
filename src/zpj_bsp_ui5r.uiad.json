@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application pj",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "my fiori app"
+  },
+  "ui5AppDetails": {
+    "appId": "eotravel"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_CB9B80ED039F5AD14E8736185D4CE7E6A1E95383_TM",
+    "semanticObject": "zpj_semobj",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_CB9B80ED039F5AD14E8736185D4CE7E6A1E95383_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "my fiori app",
+        "subtitle": "my firoi app subtitle"
+      }
+    }
+  ]
+}

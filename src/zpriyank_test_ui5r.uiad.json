@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "priyank test",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Priyank App"
+  },
+  "ui5AppDetails": {
+    "appId": "com.travel"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_B9B719AF3EC9BCF3AAA569B563D04AC420ABF83E_TM",
+    "semanticObject": "zpriyanksemobj",
+    "action": "Manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_B9B719AF3EC9BCF3AAA569B563D04AC420ABF83E_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Priyank App"
+      }
+    }
+  ]
+}

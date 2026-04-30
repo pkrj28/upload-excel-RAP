@@ -1,0 +1,4 @@
+@EndUserText.label: 'service defination for Gr'
+define service ZMAKS_SD_GR_DATA {
+  expose ZMAKS_C_GR_DATA as GRData;
+}

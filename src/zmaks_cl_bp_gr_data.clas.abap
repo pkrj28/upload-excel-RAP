@@ -1,0 +1,5 @@
+CLASS zmaks_cl_bp_gr_data DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zmaks_i_gr_data.
+ENDCLASS.
+
+CLASS zmaks_cl_bp_gr_data IMPLEMENTATION.
+ENDCLASS.

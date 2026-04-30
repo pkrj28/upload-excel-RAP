@@ -1,0 +1,35 @@
+managed;// implementation in class zbp_maks_i_gr_data unique;
+strict ( 2 );
+with draft;
+define behavior for ZMAKS_I_GR_DATA alias GRData
+implementation in class ZMAKS_CL_BP_GR_DATA unique
+persistent table zmaks_gr_data
+draft table zmaks_gr_data_dr
+lock master
+total etag LastChangeAt
+authorization master ( instance,global )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) PostingDate, PoNumber, PoItem;
+  static action uploadGRExcel parameter ZMAKS_A_FILENAME;
+  static action downloadGRExcel;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+  mapping for zmaks_gr_data
+    {
+      PostingDate  = posting_date;
+      PoNumber     = po_number;
+      PoItem       = po_item;
+      GrQty        = gr_qty;
+      HeaderText   = header_text;
+      SiteId       = site_id;
+      Uom          = uom;
+      LastChangeAt = last_change_at;
+    }
+}

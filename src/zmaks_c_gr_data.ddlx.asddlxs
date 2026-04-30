@@ -1,0 +1,23 @@
+@Metadata.layer: #CUSTOMER
+annotate entity ZMAKS_C_GR_DATA with
+{
+  @UI.lineItem: [{ position: 10, label: 'Posting Date' },
+                 { type: #FOR_ACTION, dataAction: 'downloadGRExcel', label: 'Download Excel RAP' },
+                 { type: #FOR_ACTION, dataAction: 'uploadGRExcel', label: 'Upload Excel RAP' }]
+  PostingDate;
+  @UI.lineItem: [{ position: 20, label: 'PO Number' }]
+  PoNumber;
+  @UI.lineItem: [{ position: 30, label: 'PO Item' }]
+  PoItem;
+  @UI.lineItem: [{ position: 40, label: 'GR Quantity' }]
+  GrQty;
+  @UI.lineItem: [{ position: 50, label: 'Site Id' }]
+  SiteId;
+  @UI.lineItem: [{ position: 60, label: 'Header Text' }]
+  HeaderText;
+  @UI.hidden: true
+  Uom;
+  @UI.hidden: true
+  LastChangeAt;
+
+}

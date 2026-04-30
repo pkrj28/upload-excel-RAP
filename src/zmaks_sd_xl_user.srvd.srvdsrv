@@ -1,0 +1,5 @@
+@EndUserText.label: 'service defination for user'
+define service ZMAKS_sd_XL_USER {
+  expose ZMAKS_C_XL_USER as XLUser;
+  expose ZMAKS_C_XL_DATA as XLData;
+}
